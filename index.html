@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramos_DOM</title>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <div>
+                <h1 id="title">SIMPLE DOM EXERCISE</h1>
+                <p id="description">A small demo showing DOM interaction and form handling.</p>
+            </div>
+        </header>
+
+        <main>
+            <form class="form" onsubmit="return false;" aria-label="User info form">
+                <label class="field">
+                    <div class="label-text">Name</div>
+                    <input type="text" id="nameInput" placeholder="Enter your name" aria-label="Name">
+                </label>
+
+                <label class="field">
+                    <div class="label-text">Age</div>
+                    <input type="number" id="ageInput" placeholder="Enter your age" aria-label="Age">
+                </label>
+
+                <label class="field">
+                    <div class="label-text">Email</div>
+                    <input type="email" id="emailInput" placeholder="Enter your email" aria-label="Email">
+                </label>
+
+                <div class="actions">
+                    <button id="btnClick">Submit</button>
+                </div>
+            </form>
+
+            <div id="output" aria-live="polite"></div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
